@@ -1,0 +1,19 @@
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+
+[workspace.package]
+edition = "2024"
+license = "MIT"
+repository = "https://github.com/anujdhillxn/ions-rs"
+
+[profile.release]
+lto = true
+opt-level = 3
+
+# The npm package: small over fast, since it's downloaded with the page.
+[profile.web]
+inherits = "release"
+opt-level = "z"
+codegen-units = 1
+panic = "abort"

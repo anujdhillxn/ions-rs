@@ -1,0 +1,16 @@
+[package]
+name = "ions-gpu"
+version = "0.1.0"
+description = "Draws an ions frame with the GPU, natively or in a browser"
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+ions = { path = "../ions" }
+wgpu = { version = "30", default-features = false, features = ["wgsl", "std"] }
+bytemuck = "1.25"
+
+[dev-dependencies]
+wgpu = { version = "30", default-features = false, features = ["vulkan"] }
+pollster = "1"

@@ -1,0 +1,34 @@
+{
+  "name": "ions-rs",
+  "version": "0.1.0",
+  "description": "Charged particles that attract, repel and trail behind a page, drawn with WebGPU or WebGL 2 from Rust",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "ions_web.js",
+    "ions_web.d.ts",
+    "ions_web_bg.wasm",
+    "ions_web_bg.wasm.d.ts",
+    "README.md"
+  ],
+  "sideEffects": false,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anujdhillxn/ions-rs.git"
+  },
+  "author": "Anuj Dhillon",
+  "license": "MIT",
+  "homepage": "https://github.com/anujdhillxn/ions-rs#readme",
+  "keywords": [
+    "particles",
+    "background",
+    "canvas",
+    "webgpu",
+    "webgl",
+    "wasm",
+    "animation"
+  ]
+}

@@ -1,0 +1,15 @@
+[package]
+name = "ions-saver"
+version = "0.1.0"
+description = "ions as an xsecurelock saver: the animation behind GNOME's (X11) lock screen"
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+ions = { path = "../ions" }
+ions-gpu = { path = "../ions-gpu" }
+wgpu = { version = "30", default-features = false, features = ["vulkan", "gles"] }
+x11rb = { version = "0.14", features = ["allow-unsafe-code"] }
+raw-window-handle = "0.6"
+pollster = "1"

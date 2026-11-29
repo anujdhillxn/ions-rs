@@ -1,0 +1,25 @@
+[package]
+name = "ions-web"
+version = "0.1.0"
+description = "ions in a web page's canvas, through WebGPU or WebGL 2"
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+# A page's canvas: there's nothing to build natively.
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+ions = { path = "../ions", features = ["serde"] }
+ions-gpu = { path = "../ions-gpu" }
+wgpu = { version = "30", default-features = false, features = ["webgpu", "webgl"] }
+wasm-bindgen = "0.2.130"
+wasm-bindgen-futures = "0.4"
+js-sys = "0.3"
+serde-wasm-bindgen = "0.6"
+serde = "1"
+web-sys = { version = "0.3", features = [
+    "Window", "Document", "Element", "HtmlCanvasElement", "DomRect", "MouseEvent", "Event", "EventTarget",
+    "ResizeObserver", "Performance",
+] }

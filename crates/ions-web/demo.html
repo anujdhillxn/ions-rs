@@ -1,0 +1,23 @@
+<!doctype html>
+<!-- Build with scripts/build-web.sh, serve the repo's root (python3 -m http.server), and open
+     /crates/ions-web/demo.html. -->
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ions</title>
+    <style>
+        html, body { margin: 0; height: 100%; background: #000; }
+        canvas { position: fixed; inset: 0; width: 100%; height: 100%; }
+    </style>
+</head>
+<body>
+    <canvas id="ions"></canvas>
+    <script type="module">
+        import { createIonosphere } from '/pkg/index.js';
+
+        const ions = await createIonosphere('ions', { background: getComputedStyle(document.body).backgroundColor });
+        ions.start();
+    </script>
+</body>
+</html>

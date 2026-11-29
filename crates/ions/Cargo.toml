@@ -1,0 +1,14 @@
+[package]
+name = "ions"
+version = "0.1.0"
+description = "Charged particles that attract, repel and trail: the simulation behind ions-rs"
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+bytemuck = { version = "1.25", features = ["derive"] }
+serde = { version = "1", features = ["derive"], optional = true }
+
+[features]
+serde = ["dep:serde"]
